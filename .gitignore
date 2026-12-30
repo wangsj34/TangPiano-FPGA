@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.vvp
+*.log
+*.user
+*.npy
+impl/gwsynthesis/
+impl/pnr/*.bin
+impl/pnr/*.binx
+impl/pnr/*.db
+impl/pnr/*.html
